@@ -1,0 +1,10 @@
+{
+  "family": "Wan 2.1 VACE 1.3B",
+  "profile": "512x288, 17 frames, 16 FPS; compatibility and GPU performance require a local engine smoke test",
+  "verified_metadata_date": "2026-12-19",
+  "components": [
+    {"id":"wan-vace-q4","name":"Wan 2.1 VACE Q4_K_M","type":"Video diffusion","format":"GGUF","repo":"moonbox-dev/Wan2.1-VACE-1.3B-GGUF","revision":"68f6de7c1102efd4e6d27170b4c77d70308eb8f7","file":"wan2-1-vace-Q4_K_M.gguf","bytes":1471882016,"sha256":"bc94cbae81d55ae891843babcdd2fea4e57953e38758211d38e5b52b7c0e5792","license":"apache-2.0"},
+    {"id":"umt5-q4","name":"UMT5 XXL Text Encoder","type":"Text encoder","format":"GGUF","repo":"city96/umt5-xxl-encoder-gguf","revision":"b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7","file":"umt5-xxl-encoder-Q4_K_M.gguf","bytes":3655145312,"sha256":"17cf97a5bbbc60a646d6105b832b6f657ce904a8a1ad970e4b59df0c67584a40","license":"apache-2.0"},
+    {"id":"wan-vae","name":"Wan 2.1 VAE","type":"VAE","format":"Safetensors","repo":"Comfy-Org/Wan-2.1","revision":"d6258323e18f14c60d37899da97ca555f3118259","file":"split_files/vae/wan_2.1_vae.safetensors","bytes":253815318,"sha256":"2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b","license":"apache-2.0"}
+  ]
+}

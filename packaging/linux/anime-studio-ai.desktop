@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Anime Studio AI
+Comment=Local anime production editor
+Exec=anime-studio
+Icon=anime-studio-ai
+Terminal=false
+Categories=Graphics;AudioVideo;Video;
+StartupNotify=true

@@ -1,0 +1,6 @@
+find_package(Qt6 6.8 REQUIRED COMPONENTS Test)
+qt_add_executable(studio-tests test_project.cpp ../src/domain/project.cpp ../src/domain/project.h ../src/services/tools.cpp ../src/services/jobs.cpp ../src/services/jobs.h ../src/rendering/compositor.cpp)
+target_include_directories(studio-tests PRIVATE ../src)
+target_link_libraries(studio-tests PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::Sql Qt6::Concurrent Qt6::Test)
+add_test(NAME studio-domain COMMAND studio-tests)
+set_tests_properties(studio-domain PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")

@@ -1,0 +1,58 @@
+# Qt / CMake build outputs and local SDKs
+/build*/
+/cmake-build-*/
+/out/
+/CMakeCache.txt
+/CMakeFiles/
+/CTestTestfile.cmake
+/CPackConfig.cmake
+/CPackSourceConfig.cmake
+/cmake_install.cmake
+/compile_commands.json
+/CMakeUserPresets.json
+/Testing/
+*.ninja
+.ninja_*
+
+# Qt Creator and editor-local settings
+CMakeLists.txt.user*
+*.pro.user*
+*.user
+/.qtcreator/
+/.idea/
+/.vscode/
+
+# Python worker dependencies and bytecode
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Downloaded checkpoints, partial transfers and generated project media
+/models/
+/checkpoints/
+/generated/
+/exports/
+/projects/
+*.gguf
+*.safetensors
+*.ckpt
+*.part
+*.part.invalid
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local logs and temporary files
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
